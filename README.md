@@ -20,7 +20,7 @@ for distributed data pipelines.
 ## Development
 
     uv sync
-    uv run python main.py
+    uv run data-reliability-ai
 
 ## Event Ingestion
 
