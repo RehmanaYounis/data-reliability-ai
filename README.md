@@ -22,6 +22,21 @@ for distributed data pipelines.
     uv sync
     uv run python main.py
 
+## Event Ingestion
+
+- Validated event contracts using Pydantic.
+- Reproducible synthetic workloads using seeded random generation.
+- Memory-efficient event generation using Python iterators.
+- Automated validation of event schemas and generator behavior.
+
+## Testing
+
+```bash
+uv run pytest -v
+uv run ruff check .
+uv run ruff format --check .
+```
+
 ## Status
 
 Under active development.
