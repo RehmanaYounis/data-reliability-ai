@@ -1,6 +1,6 @@
 import pytest
 
-from data_reliability_ai.generator import generate_events
+from data_reliability_ai.ingestion.generator import generate_events
 
 
 def test_event_count():
@@ -28,9 +28,7 @@ def test_different_seeds():
 
 
 def test_event_ordering():
-    timestamps = [
-        event.occurred_at for event in generate_events(100)
-    ]
+    timestamps = [event.occurred_at for event in generate_events(100)]
 
     assert timestamps == sorted(timestamps)
 
