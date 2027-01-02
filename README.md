@@ -1,4 +1,4 @@
-# Data Reliability AI
+# SentinelOps
 
 Agentic incident response and reliability engineering
 for distributed data pipelines.
@@ -20,7 +20,7 @@ for distributed data pipelines.
 ## Development
 
     uv sync
-    uv run data-reliability-ai
+    uv run sentinelops
 
 ## Event Ingestion
 

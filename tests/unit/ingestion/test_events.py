@@ -4,7 +4,7 @@ from uuid import uuid4
 import pytest
 from pydantic import ValidationError
 
-from data_reliability_ai.ingestion.events import EventType, PlatformEvent
+from sentinelops.ingestion.events import EventType, PlatformEvent
 
 
 @pytest.fixture

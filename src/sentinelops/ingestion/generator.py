@@ -3,7 +3,7 @@ from collections.abc import Iterator
 from datetime import UTC, datetime, timedelta
 from uuid import UUID
 
-from data_reliability_ai.ingestion.events import EventType, PlatformEvent
+from sentinelops.ingestion.events import EventType, PlatformEvent
 
 
 def generate_events(
