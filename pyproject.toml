@@ -1,5 +1,5 @@
 [project]
-name = "data-reliability-ai"
+name = "sentinelops"
 version = "0.1.0"
 description = "Agentic incident response and reliability engineering for distributed data pipelines."
 readme = "README.md"
@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-data-reliability-ai = "data_reliability_ai:main"
+sentinelops = "sentinelops:main"
 
 [build-system]
 requires = ["uv_build>=0.13.0,<0.14.0"]

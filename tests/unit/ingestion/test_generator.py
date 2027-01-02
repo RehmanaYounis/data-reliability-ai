@@ -1,6 +1,6 @@
 import pytest
 
-from data_reliability_ai.ingestion.generator import generate_events
+from sentinelops.ingestion.generator import generate_events
 
 
 def test_event_count():
